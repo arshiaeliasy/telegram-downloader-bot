@@ -1,0 +1,7 @@
+python-telegram-bot[rate-limiter]==21.9
+yt-dlp>=2024.12.13
+python-dotenv>=1.0.1
+
+# ffmpeg داخل بسته pip: روی هاست‌هایی که apt/root ندارند (مثل پلن رایگان FadeHost)
+# همین کافی است تا ادغام ویدئو+صدا و ساخت MP3 کار کند.
+imageio-ffmpeg>=0.5.1

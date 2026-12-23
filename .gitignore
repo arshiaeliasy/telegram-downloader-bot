@@ -1,0 +1,11 @@
+.env
+.env.fadehost
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/
+downloads/
+logs/
+cookies/
+*.zip
